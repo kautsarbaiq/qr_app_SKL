@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:ticket_scanner_app/core/app_theme.dart';
+// PERBAIKAN: Nama file adalah theme.dart, bukan app_theme.dart
+import 'package:ticket_scanner_app/core/theme.dart'; 
 import 'package:ticket_scanner_app/providers/theme_provider.dart';
 import 'package:ticket_scanner_app/screens/splash_screen.dart';
 

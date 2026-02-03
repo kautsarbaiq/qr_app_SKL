@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'qr_scanner_screen.dart';
-import 'profile_screen.dart';
+// PERBAIKAN: Sesuaikan import dengan folder screens di dalam screens
+import 'screens/profile_screen.dart'; 
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -10,7 +11,6 @@ class HomeScreen extends StatefulWidget {
 }
 
 class _HomeScreenState extends State<HomeScreen> {
-  // Data dummy untuk testing sebelum konek API sungguhan
   List<Map<String, dynamic>> tickets = [
     {'id': '1', 'title': 'Konser Tulus', 'isRedeemed': false},
     {'id': '2', 'title': 'Tiket Bioskop', 'isRedeemed': true},
@@ -24,7 +24,10 @@ class _HomeScreenState extends State<HomeScreen> {
         actions: [
           IconButton(
             icon: const Icon(Icons.person_outline),
-            onPressed: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const ProfileScreen())),
+            onPressed: () => Navigator.push(
+              context, 
+              MaterialPageRoute(builder: (_) => const ProfileScreen())
+            ),
           )
         ],
       ),
@@ -52,7 +55,10 @@ class _HomeScreenState extends State<HomeScreen> {
         },
       ),
       floatingActionButton: FloatingActionButton.extended(
-        onPressed: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const QRScannerScreen())),
+        onPressed: () => Navigator.push(
+          context, 
+          MaterialPageRoute(builder: (_) => const QRScannerScreen())
+        ),
         label: const Text("Scan QR"),
         icon: const Icon(Icons.qr_code_scanner),
       ),
