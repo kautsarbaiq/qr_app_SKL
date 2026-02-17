@@ -8,7 +8,9 @@ plugins {
 android {
     namespace = "com.example.ticket_scanner_app"
     compileSdk = flutter.compileSdkVersion
-    ndkVersion = flutter.ndkVersion
+    
+    // PERBAIKAN: Menggunakan versi NDK yang diminta oleh plugin (Firebase, Mobile Scanner, dll)
+    ndkVersion = "27.0.12077973"
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
